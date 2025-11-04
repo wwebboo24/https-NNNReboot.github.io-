@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Reboot NNN</title>
+<style>
+  html, body {
+    margin: 0;
+    padding: 0;
+    height: 100%;
+    font-family: 'Poppins', sans-serif;
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+  }
+
+  section {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    text-align: center;
+  }
+
+  #intro {
+    background: #0f2027;
+    background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  }
+
+  #button-page {
+    background: linear-gradient(135deg, #1e3c72, #2a5298);
+  }
+
+  h1 {
+    font-size: 3em;
+    margin-bottom: 0.3em;
+  }
+
+  p {
+    max-width: 600px;
+    font-size: 1.2em;
+    line-height: 1.5;
+  }
+
+  a.button {
+    display: inline-block;
+    padding: 14px 32px;
+    margin-top: 40px;
+    background-color: #ffffff;
+    color: #2a5298;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+  }
+
+  a.button:hover {
+    background-color: #2a5298;
+    color: white;
+  }
+
+  .scroll-down {
+    margin-top: 50px;
+    font-size: 1.1em;
+    opacity: 0.8;
+  }
+
+  .scroll-down a {
+    color: #fff;
+    text-decoration: underline;
+  }
+</style>
+</head>
+<body>
+
+  <section id="intro">
+    <h1>Welcome to Reboot NNN</h1>
+    <p>Sometimes all it takes is one restart to refocus your mind.</p>
+    <div class="scroll-down">
+      <a href="#button-page">Scroll down ↓</a>
+    </div>
+  </section>
+
+  <section id="button-page">
+    <h1>Ready?</h1>
+    <a href="#" class="button">Reboot NNN</a>
+  </section>
+
+</body>
+</html>
